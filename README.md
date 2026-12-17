@@ -1,48 +1,58 @@
 # Joe Barrington
 
-Welcome to my GitHub. I'm the founder of **[Dr Forest](https://drforest.co.uk)**, a small-batch fertiliser brand based in Stockport, where I formulate, blend, and pack every product myself.
+Welcome to my GitHub. I'm the founder of **[Dr Forest](https://www.drforest.co.uk)**, a small-batch fertiliser brand based in Stockport, where I formulate, blend and pack every product myself.
 
 ---
 
-## 🌱 About Dr Forest
+## About Dr Forest
 
-Dr Forest is named after my grandfather, Dr Forrest, a GP near Preston who grew exceptional runner beans in his back garden and made piccalilli for family and friends. That same spirit of quality and care drives everything I do.
+Dr Forest is named after my grandfather, Dr Forrest, who was a GP for a mining town near Preston his whole working life. Off-shift he kept a back-garden plot growing runner beans for the piccalilli he made for family and friends.
 
 I sell through:
-- 🛒 **[Shopify](https://drforest.co.uk)** – My primary storefront
-- 📦 **Amazon UK** – Wider reach
-- 🏪 **eBay UK** – Community marketplace
+- **[Shopify](https://www.drforest.co.uk)**: my main storefront
+- **Amazon UK**
+- **eBay UK**
 
 ---
 
-## 💻 What You'll Find Here
+## Projects
+
+### [Growing Planner](https://github.com/drforestuk/growing-planner)
+
+A free garden planner for raised beds and allotments. Tell it how much room you have and what you like to eat, and it builds a month-by-month plan from today: where each crop goes, sowing and planting dates set to your local frosts, how many plants fit, the harvest to expect, a 3D view of your beds through the year and next year's crop rotation. 150 crops, no sign-up, MIT licence.
+
+**Use it:** [drforest.co.uk/pages/growing-planner](https://www.drforest.co.uk/pages/growing-planner) · **Code:** [drforestuk/growing-planner](https://github.com/drforestuk/growing-planner)
+
+---
+
+## What you'll find here
 
 This is where I build the tooling that runs a one-person e-commerce business without a team:
 
-- **Shopify Sections & Calculators** – Custom Liquid implementations that extend Shopify's capabilities
-- **Marketplace Templates** – Listing templates for eBay and Amazon that maintain brand consistency
-- **Data Sync Scripts** – Keeping product information straight across three marketplaces
-- **Automation** – Search Console integrations, email workflows, and business intelligence
+- **Shopify sections and calculators**: custom Liquid that extends what Shopify can do
+- **Marketplace templates**: listing templates for eBay and Amazon that keep the brand consistent
+- **Data sync scripts**: keeping product information straight across three marketplaces
+- **Automation**: Search Console integrations, email workflows and business intelligence
 
 ---
 
-## 🔬 What Interests Me
+## What interests me
 
-- **Soil Science & Plant Nutrition** – Particularly where peer-reviewed evidence diverges from gardening folklore
-- **Making Shopify Work Without JavaScript** – Finding creative Liquid solutions to design challenges
-- **Learning for Its Own Sake** – History, religion, and sceptical inquiry
+- **Soil science and plant nutrition**, particularly where peer-reviewed evidence diverges from gardening folklore
+- **Making Shopify work without JavaScript**: finding Liquid solutions to design problems
+- **Learning for its own sake**: history, religion and sceptical inquiry
 
 ---
 
-## 📬 Let's Connect
+## Get in touch
 
-- **Website:** [drforest.co.uk](https://drforest.co.uk)
+- **Website:** [drforest.co.uk](https://www.drforest.co.uk)
 - **Email:** joe@drforest.co.uk
 
 ---
 
-## 📖 A Little Background
+## A little background
 
-I spent fifteen years in professional kitchens before launching Dr Forest in 2020. That culinary background taught me precision, consistency, and how to scale quality – principles that carry through to fertiliser formulation and everything else I build.
+I spent fifteen years in professional kitchens before launching Dr Forest in 2020. That taught me precision, consistency and how to scale quality, and those carry through to fertiliser formulation and everything else I build.
 
-Thanks for stopping by. Happy growing! 🌿
+Thanks for stopping by.
